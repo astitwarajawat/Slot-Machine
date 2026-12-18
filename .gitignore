@@ -113,3 +113,6 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Burst compiler output written during WebGL builds
+/[Dd]ata/
